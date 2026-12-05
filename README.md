@@ -2,7 +2,7 @@
 
 **Open the app: [deskjet808.github.io/surf-forecast](https://deskjet808.github.io/surf-forecast/)**
 
-A longboard dawn-patrol surf forecast for the Sunshine Coast and Gold Coast (Queensland). It's a static page with no build step, hosted on GitHub Pages.
+A longboard dawn-patrol surf forecast for the Sunshine Coast and Gold Coast (Queensland), and Northern NSW and Sydney (New South Wales). It's a static page with no build step, hosted on GitHub Pages.
 
 - **Rating rules** are all in [`config.js`](config.js) and are commented so you can tweak them.
 - **Data sources** are free, with no API keys:
