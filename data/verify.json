@@ -65,9 +65,9 @@
   "2026-12-20/0":{"hs":2.15,"text":{"seas":"1.5 metres, increasing to 1.5 to 2 metres during the morning.","swell":"Southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore during the morning.","wind":"Southeasterly 15 to 25 knots, reaching up to 30 knots during the morning."},"wind":[135,28,46]},
   "2026-12-20/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres during the morning.","swell":"Southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore during the afternoon.","wind":"Southeasterly 15 to 25 knots."},"wind":[135,28,46]},
   "2026-12-20/2":{"hs":1.6,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres during the morning.","swell":"South to southeasterly around 1 metre.","wind":"Southeasterly 15 to 25 knots."},"wind":[135,28,46]},
-  "2026-12-21/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres offshore north of Point Lookout.","swell":"East to southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.","wind":"Southeasterly 15 to 20 knots turning easterly in the evening."},"wind":[135,28,37]},
+  "2026-12-21/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres offshore north of Point Lookout.","swell":"East to southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.","wind":"Southeasterly 15 to 20 knots turning easterly in the late morning and early afternoon."},"wind":[135,28,37]},
   "2026-12-21/2":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres offshore north of Point Lookout.","swell":"East to southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.","wind":"Southeasterly 15 to 20 knots turning easterly during the evening."},"wind":[135,28,37]},
-  "2026-12-22/2":{"hs":1.6,"text":{"seas":"Around 1 metre, increasing to 1 to 1.5 metres offshore.","swell":"Easterly around 1 metre.","wind":"Easterly 15 to 20 knots tending northeasterly during the evening."},"wind":[90,28,37]}
+  "2026-12-22/2":{"hs":1.6,"text":{"seas":"Around 1 metre, increasing to 1 to 1.5 metres offshore.","swell":"Easterly around 1 metre.","wind":"Easterly 15 to 20 knots tending northeasterly during the afternoon."},"wind":[90,28,37]}
  },
  "nnsw":{
   "2026-11-27/0":{"hs":1.95,"text":{"seas":"Around 1 metre, increasing to 1 to 1.5 metres offshore south of Cape Byron during the afternoon.","swell":"Easterly 1.5 metres.","wind":"Easterly 15 to 20 knots turning northeasterly in the late afternoon."},"wind":[90,28,37]},
@@ -134,7 +134,7 @@
   "2026-12-20/0":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres north of Yamba during the morning.","swell":"Southeasterly 1 to 1.5 metres.","wind":"Southeasterly 15 to 20 knots, reaching up to 25 knots north of Yamba during the morning."},"wind":[135,28,37]},
   "2026-12-20/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres north of Yamba during the morning.","swell":"Southerly 1 to 1.5 metres, decreasing to around 1 metre around midday.","wind":"Southeasterly 15 to 25 knots."},"wind":[135,28,46]},
   "2026-12-20/2":{"hs":1.95,"text":{"seas":"1 to 2 metres.","swell":"Southerly around 1 metre, tending southeasterly 1 to 1.5 metres during the morning.","wind":"Southeasterly 15 to 25 knots."},"wind":[135,28,46]},
-  "2026-12-21/1":{"hs":1.27,"text":{"seas":"1 to 1.5 metres, decreasing to 1 metre during the morning.","swell":"Southeasterly 1.5 metres, tending southerly below 0.5 metres during the morning.","wind":"Southeasterly 10 to 15 knots turning easterly in the late morning and early afternoon."},"wind":[135,19,28]},
+  "2026-12-21/1":{"hs":1.27,"text":{"seas":"Around 1 metre, increasing to 1 to 1.5 metres offshore north of Cape Byron.","swell":"Southeasterly 1.5 metres, tending southerly below 0.5 metres during the morning.","wind":"Southeasterly 10 to 15 knots, reaching up to 20 knots offshore north of Yamba during the day. Winds turning easterly in the late morning and early afternoon."},"wind":[135,19,28]},
   "2026-12-21/2":{"hs":1.95,"text":{"seas":"1 to 1.5 metres, decreasing to 1 metre during the morning.","swell":"Southeasterly 1.5 metres, tending easterly around 1 metre during the morning.","wind":"Southeasterly 10 to 15 knots turning easterly during the afternoon."},"wind":[135,19,28]},
   "2026-12-22/2":{"hs":1.41,"text":{"seas":"Around 1 metre.","swell":"Easterly around 1 metre.","wind":"Easterly 10 to 15 knots turning northeasterly 15 to 20 knots during the day."},"wind":[90,19,28]}
  },
@@ -203,9 +203,9 @@
   "2026-12-20/0":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres during the morning.","swell":"Southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore around midday.","wind":"Southeasterly 15 to 20 knots increasing to 20 to 25 knots in the morning. Winds reaching up to 30 knots offshore in the evening."},"wind":[135,28,37]},
   "2026-12-20/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres around midday.","swell":"Southeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore around midday.","wind":"Southeasterly 15 to 20 knots increasing to 20 to 25 knots in the middle of the day."},"wind":[135,28,37]},
   "2026-12-20/2":{"hs":1.6,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres during the afternoon or evening.","swell":"South to southeasterly around 1 metre.","wind":"Southeasterly 15 to 25 knots."},"wind":[135,28,46]},
-  "2026-12-21/1":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1 to 2 metres offshore.","swell":"Southeasterly 1 to 1.5 metres, decreasing to around 1 metre around midday, then tending easterly 1 to 1.5 metres during ","wind":"Southeasterly 15 to 20 knots turning easterly in the evening."},"wind":[135,28,37]},
+  "2026-12-21/1":{"hs":1.95,"text":{"seas":"1 to 2 metres.","swell":"Southeasterly 1 to 1.5 metres, decreasing to around 1 metre around midday, then tending easterly 1 to 1.5 metres during ","wind":"Southeasterly 15 to 20 knots turning easterly in the late morning and afternoon."},"wind":[135,28,37]},
   "2026-12-21/2":{"hs":1.77,"text":{"seas":"1 to 1.5 metres, increasing to 1.5 to 2 metres offshore.","swell":"Southeasterly 1 to 1.5 metres, tending easterly around 1 metre during the evening.","wind":"Southeasterly 15 to 20 knots turning easterly during the afternoon."},"wind":[135,28,37]},
-  "2026-12-22/2":{"hs":1.77,"text":{"seas":"Around 1 metre, increasing to 1 to 1.5 metres offshore.","swell":"Easterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.","wind":"Easterly 15 to 20 knots tending northeasterly during the evening."},"wind":[90,28,37]}
+  "2026-12-22/2":{"hs":1.77,"text":{"seas":"Below 1 metre, increasing to 1 to 1.5 metres offshore.","swell":"Easterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.","wind":"Easterly 15 to 20 knots turning northeasterly during the afternoon."},"wind":[90,28,37]}
  },
  "syd":{
   "2026-11-27/0":{"hs":1.8,"text":{"seas":"Below 1 metre, increasing to 1 to 2 metres during the afternoon.","swell":"Easterly around 1 metre.","wind":"Northeasterly 15 to 20 knots, reaching up to 30 knots offshore in the late evening."},"wind":[45,28,37]},
@@ -838,7 +838,12 @@
   "2026-12-19T16":[1.66,1.66,1.54],
   "2026-12-19T17":[1.7,1.7,1.56],
   "2026-12-19T18":[1.76,1.76,1.56],
-  "2026-12-19T19":[1.8,1.8,1.58]
+  "2026-12-19T19":[1.8,1.8,1.58],
+  "2026-12-20T04":[2.44,2.44,2.46],
+  "2026-12-20T05":[2.42,2.42,2.46],
+  "2026-12-20T06":[2.4,2.4,2.46],
+  "2026-12-20T07":[2.38,2.38,2.46],
+  "2026-12-20T08":[2.34,2.34,2.4]
  },
  "Caloundra":{
   "2026-11-15T04":[0.84,0.78,0.96],
@@ -1400,7 +1405,12 @@
   "2026-12-19T16":[0.76,0.76,0.68],
   "2026-12-19T17":[0.8,0.8,0.7],
   "2026-12-19T18":[0.82,0.82,0.7],
-  "2026-12-19T19":[0.86,0.86,0.72]
+  "2026-12-19T19":[0.86,0.86,0.72],
+  "2026-12-20T04":[1.2,1.2,1.02],
+  "2026-12-20T05":[1.24,1.24,1.1],
+  "2026-12-20T06":[1.26,1.26,1.2],
+  "2026-12-20T07":[1.3,1.3,1.28],
+  "2026-12-20T08":[1.3,1.3,1.3]
  },
  "Gold Coast Mk4":{
   "2026-11-15T04":[0.62,0.6,0.68],
@@ -1962,7 +1972,12 @@
   "2026-12-19T16":[1.0,1.0,0.76],
   "2026-12-19T17":[1.02,1.02,0.78],
   "2026-12-19T18":[1.02,1.02,0.82],
-  "2026-12-19T19":[1.04,1.04,0.84]
+  "2026-12-19T19":[1.04,1.04,0.84],
+  "2026-12-20T04":[1.12,1.12,1.1],
+  "2026-12-20T05":[1.16,1.16,1.14],
+  "2026-12-20T06":[1.22,1.22,1.18],
+  "2026-12-20T07":[1.26,1.26,1.22],
+  "2026-12-20T08":[1.32,1.32,1.3]
  },
  "Mooloolaba":{
   "2026-11-15T04":[0.76,0.74,0.82],
@@ -2524,7 +2539,12 @@
   "2026-12-19T16":[0.82,0.82,0.74],
   "2026-12-19T17":[0.84,0.84,0.76],
   "2026-12-19T18":[0.86,0.86,0.78],
-  "2026-12-19T19":[0.88,0.88,0.8]
+  "2026-12-19T19":[0.88,0.88,0.8],
+  "2026-12-20T04":[1.12,1.12,1.0],
+  "2026-12-20T05":[1.2,1.2,1.06],
+  "2026-12-20T06":[1.3,1.3,1.1],
+  "2026-12-20T07":[1.38,1.38,1.16],
+  "2026-12-20T08":[1.4,1.4,1.26]
  },
  "Palm Beach Mk4":{
   "2026-11-15T04":[0.98,0.96,1.1],
@@ -3086,7 +3106,12 @@
   "2026-12-19T16":[1.4,1.4,1.12],
   "2026-12-19T17":[1.42,1.42,1.16],
   "2026-12-19T18":[1.42,1.42,1.2],
-  "2026-12-19T19":[1.44,1.44,1.24]
+  "2026-12-19T19":[1.44,1.44,1.24],
+  "2026-12-20T04":[1.62,1.62,1.6],
+  "2026-12-20T05":[1.7,1.7,1.68],
+  "2026-12-20T06":[1.76,1.76,1.76],
+  "2026-12-20T07":[1.84,1.84,1.84],
+  "2026-12-20T08":[1.94,1.94,1.92]
  },
  "Sydney":{
   "2026-11-15T04":[1.06,1.04,1.2],
@@ -3648,7 +3673,12 @@
   "2026-12-19T16":[1.74,1.74,1.54],
   "2026-12-19T17":[1.7,1.7,1.52],
   "2026-12-19T18":[1.68,1.68,1.52],
-  "2026-12-19T19":[1.64,1.64,1.5]
+  "2026-12-19T19":[1.64,1.64,1.5],
+  "2026-12-20T04":[1.36,1.36,1.32],
+  "2026-12-20T05":[1.34,1.34,1.3],
+  "2026-12-20T06":[1.32,1.32,1.3],
+  "2026-12-20T07":[1.3,1.3,1.28],
+  "2026-12-20T08":[1.28,1.28,1.28]
  },
  "Tweed Offshore":{
   "2026-11-15T04":[1.06,1.06,1.22],
@@ -4210,7 +4240,12 @@
   "2026-12-19T16":[1.56,1.56,1.3],
   "2026-12-19T17":[1.58,1.58,1.34],
   "2026-12-19T18":[1.6,1.6,1.36],
-  "2026-12-19T19":[1.62,1.62,1.4]
+  "2026-12-19T19":[1.62,1.62,1.4],
+  "2026-12-20T04":[1.9,1.9,1.84],
+  "2026-12-20T05":[2.02,2.02,1.96],
+  "2026-12-20T06":[2.12,2.12,2.08],
+  "2026-12-20T07":[2.24,2.24,2.2],
+  "2026-12-20T08":[2.28,2.28,2.22]
  }
 },
 "obs":{
@@ -4859,7 +4894,12 @@
   "2026-12-19T16":0.87,
   "2026-12-19T17":0.89,
   "2026-12-19T18":0.92,
-  "2026-12-19T19":0.94
+  "2026-12-19T19":0.94,
+  "2026-12-20T04":1.0,
+  "2026-12-20T05":1.0,
+  "2026-12-20T06":0.95,
+  "2026-12-20T07":0.97,
+  "2026-12-20T08":0.97
  },
  "Gold Coast Mk4":{
   "2026-11-16T04":0.69,
@@ -5405,7 +5445,12 @@
   "2026-12-19T16":1.2,
   "2026-12-19T17":1.18,
   "2026-12-19T18":1.19,
-  "2026-12-19T19":1.23
+  "2026-12-19T19":1.23,
+  "2026-12-20T04":1.08,
+  "2026-12-20T05":1.12,
+  "2026-12-20T06":1.21,
+  "2026-12-20T07":1.39,
+  "2026-12-20T08":1.43
  },
  "Mooloolaba":{
   "2026-11-16T04":0.71,
@@ -5951,7 +5996,12 @@
   "2026-12-19T16":0.99,
   "2026-12-19T17":1.19,
   "2026-12-19T18":1.28,
-  "2026-12-19T19":1.28
+  "2026-12-19T19":1.28,
+  "2026-12-20T04":1.39,
+  "2026-12-20T05":1.46,
+  "2026-12-20T06":1.45,
+  "2026-12-20T07":1.42,
+  "2026-12-20T08":1.5
  },
  "Palm Beach Mk4":{
   "2026-11-16T04":0.79,
@@ -6497,7 +6547,12 @@
   "2026-12-19T16":0.82,
   "2026-12-19T17":0.83,
   "2026-12-19T18":0.8,
-  "2026-12-19T19":0.95
+  "2026-12-19T19":0.95,
+  "2026-12-20T04":1.06,
+  "2026-12-20T05":1.06,
+  "2026-12-20T06":1.08,
+  "2026-12-20T07":1.17,
+  "2026-12-20T08":1.27
  },
  "Sydney":{
   "2026-11-20T04":1.83,
@@ -7061,7 +7116,12 @@
   "2026-12-19T16":1.29,
   "2026-12-19T17":1.35,
   "2026-12-19T18":1.39,
-  "2026-12-19T19":1.56
+  "2026-12-19T19":1.56,
+  "2026-12-20T04":2.05,
+  "2026-12-20T05":2.29,
+  "2026-12-20T06":2.31,
+  "2026-12-20T07":2.23,
+  "2026-12-20T08":2.46
  }
 },
 "obsx":{
@@ -7662,7 +7722,12 @@
   "2026-12-19T16":[143,3.9],
   "2026-12-19T17":[155,4.5],
   "2026-12-19T18":[152,4.5],
-  "2026-12-19T19":[150,4.3]
+  "2026-12-19T19":[150,4.3],
+  "2026-12-20T04":[129,4.3],
+  "2026-12-20T05":[124,4.8],
+  "2026-12-20T06":[127,5.0],
+  "2026-12-20T07":[127,4.8],
+  "2026-12-20T08":[125,5.0]
  },
  "Gold Coast Mk4":{
   "2026-11-19T04":[107,9.5],
@@ -8160,7 +8225,12 @@
   "2026-12-19T16":[144,4.9],
   "2026-12-19T17":[144,5.6],
   "2026-12-19T18":[138,5.1],
-  "2026-12-19T19":[124,6.7]
+  "2026-12-19T19":[124,6.7],
+  "2026-12-20T04":[107,7.1],
+  "2026-12-20T05":[105,9.5],
+  "2026-12-20T06":[107,9.1],
+  "2026-12-20T07":[114,8.3],
+  "2026-12-20T08":[112,8.0]
  },
  "Mooloolaba":{
   "2026-11-19T04":[112,8.3],
@@ -8658,7 +8728,12 @@
   "2026-12-19T16":[121,11.8],
   "2026-12-19T17":[124,11.8],
   "2026-12-19T18":[137,5.6],
-  "2026-12-19T19":[146,5.3]
+  "2026-12-19T19":[146,5.3],
+  "2026-12-20T04":[129,5.0],
+  "2026-12-20T05":[132,5.9],
+  "2026-12-20T06":[134,5.9],
+  "2026-12-20T07":[127,7.1],
+  "2026-12-20T08":[131,7.1]
  },
  "Palm Beach Mk4":{
   "2026-11-19T04":[99,9.1],
@@ -9156,7 +9231,12 @@
   "2026-12-19T16":[82,8.3],
   "2026-12-19T17":[92,8.3],
   "2026-12-19T18":[88,9.5],
-  "2026-12-19T19":[106,6.7]
+  "2026-12-19T19":[106,6.7],
+  "2026-12-20T04":[84,6.2],
+  "2026-12-20T05":[88,9.5],
+  "2026-12-20T06":[97,8.7],
+  "2026-12-20T07":[94,8.3],
+  "2026-12-20T08":[92,8.3]
  },
  "Sydney":{
   "2026-11-20T04":[59,7.3],
@@ -9720,7 +9800,12 @@
   "2026-12-19T16":[151,6.5],
   "2026-12-19T17":[146,6.2],
   "2026-12-19T18":[133,6.7],
-  "2026-12-19T19":[135,6.7]
+  "2026-12-19T19":[135,6.7],
+  "2026-12-20T04":[150,9.1],
+  "2026-12-20T05":[145,9.1],
+  "2026-12-20T06":[146,9.1],
+  "2026-12-20T07":[152,8.7],
+  "2026-12-20T08":[150,7.1]
  }
 },
 "since":"2026-11-23",
@@ -10286,7 +10371,12 @@
   "2026-12-19T16":{"dir":145,"ecmwf":[1.8,1.66,1.34],"gfs":[1.58,1.62,1.62],"main":[1.66,1.66,1.54],"per":5.8},
   "2026-12-19T17":{"dir":144,"ecmwf":[1.86,1.7,1.42],"gfs":[1.58,1.64,1.6],"main":[1.7,1.7,1.56],"per":6.0},
   "2026-12-19T18":{"dir":144,"ecmwf":[1.92,1.74,1.5],"gfs":[1.64,1.64,1.6],"main":[1.76,1.76,1.56],"per":6.3},
-  "2026-12-19T19":{"dir":143,"ecmwf":[1.98,1.78,1.58],"gfs":[1.78,1.66,1.64],"main":[1.8,1.8,1.58],"per":6.7}
+  "2026-12-19T19":{"dir":143,"ecmwf":[1.98,1.78,1.58],"gfs":[1.78,1.66,1.64],"main":[1.8,1.8,1.58],"per":6.7},
+  "2026-12-20T04":{"dir":153,"ecmwf":[3.0,2.84,2.42],"gfs":[2.6,2.62,2.52],"main":[2.44,2.44,2.46],"per":7.8},
+  "2026-12-20T05":{"dir":152,"ecmwf":[2.96,2.84,2.56],"gfs":[2.56,2.54,2.48],"main":[2.42,2.42,2.46],"per":7.7},
+  "2026-12-20T06":{"dir":151,"ecmwf":[2.9,2.84,2.68],"gfs":[2.52,2.46,2.46],"main":[2.4,2.4,2.46],"per":7.5},
+  "2026-12-20T07":{"dir":150,"ecmwf":[2.86,2.84,2.82],"gfs":[2.46,2.4,2.44],"main":[2.38,2.38,2.46],"per":7.2},
+  "2026-12-20T08":{"dir":149,"ecmwf":[2.8,2.8,2.8],"gfs":[2.42,2.36,2.4],"main":[2.34,2.34,2.4],"per":7.2}
  },
  "Caloundra":{
   "2026-11-15T04":{"dir":42,"ecmwf":[0.98,1.04,1.08],"gfs":[0.88,0.9,1.04],"main":[0.84,0.78,0.96],"per":6.0},
@@ -10848,7 +10938,12 @@
   "2026-12-19T16":{"dir":115,"ecmwf":[1.06,0.98,0.96],"gfs":[0.74,0.76,0.72],"main":[0.76,0.76,0.68],"per":5.8},
   "2026-12-19T17":{"dir":116,"ecmwf":[1.16,0.98,0.98],"gfs":[0.78,0.8,0.72],"main":[0.8,0.8,0.7],"per":5.2},
   "2026-12-19T18":{"dir":118,"ecmwf":[1.26,1.0,1.02],"gfs":[0.84,0.86,0.74],"main":[0.82,0.82,0.7],"per":4.3},
-  "2026-12-19T19":{"dir":119,"ecmwf":[1.36,1.0,1.04],"gfs":[0.94,0.92,0.76],"main":[0.86,0.86,0.72],"per":4.0}
+  "2026-12-19T19":{"dir":119,"ecmwf":[1.36,1.0,1.04],"gfs":[0.94,0.92,0.76],"main":[0.86,0.86,0.72],"per":4.0},
+  "2026-12-20T04":{"dir":128,"ecmwf":[1.62,1.44,1.2],"gfs":[1.7,1.68,1.52],"main":[1.2,1.2,1.02],"per":7.5},
+  "2026-12-20T05":{"dir":127,"ecmwf":[1.66,1.56,1.3],"gfs":[1.72,1.72,1.52],"main":[1.24,1.24,1.1],"per":7.3},
+  "2026-12-20T06":{"dir":127,"ecmwf":[1.68,1.66,1.42],"gfs":[1.76,1.82,1.5],"main":[1.26,1.26,1.2],"per":6.8},
+  "2026-12-20T07":{"dir":126,"ecmwf":[1.72,1.78,1.52],"gfs":[1.84,1.94,1.54],"main":[1.3,1.3,1.28],"per":6.5},
+  "2026-12-20T08":{"dir":124,"ecmwf":[1.72,1.78,1.58],"gfs":[1.92,1.98,1.58],"main":[1.3,1.3,1.3],"per":6.2}
  },
  "Gold Coast Mk4":{
   "2026-11-15T04":{"dir":60,"ecmwf":[1.0,1.12,1.12],"gfs":[0.78,0.8,0.9],"main":[0.62,0.6,0.68],"per":3.9},
@@ -11410,7 +11505,12 @@
   "2026-12-19T16":{"dir":136,"ecmwf":[1.62,1.42,0.98],"gfs":[1.2,1.14,0.82],"main":[1.0,1.0,0.76],"per":8.8},
   "2026-12-19T17":{"dir":135,"ecmwf":[1.66,1.46,1.08],"gfs":[1.22,1.18,0.96],"main":[1.02,1.02,0.78],"per":7.8},
   "2026-12-19T18":{"dir":133,"ecmwf":[1.7,1.52,1.18],"gfs":[1.22,1.2,1.08],"main":[1.02,1.02,0.82],"per":6.3},
-  "2026-12-19T19":{"dir":132,"ecmwf":[1.74,1.56,1.28],"gfs":[1.22,1.22,1.12],"main":[1.04,1.04,0.84],"per":5.3}
+  "2026-12-19T19":{"dir":132,"ecmwf":[1.74,1.56,1.28],"gfs":[1.22,1.22,1.12],"main":[1.04,1.04,0.84],"per":5.3},
+  "2026-12-20T04":{"dir":127,"ecmwf":[2.24,1.96,1.7],"gfs":[1.58,1.62,1.3],"main":[1.12,1.12,1.1],"per":5.8},
+  "2026-12-20T05":{"dir":128,"ecmwf":[2.3,2.06,1.78],"gfs":[1.62,1.7,1.42],"main":[1.16,1.16,1.14],"per":6.0},
+  "2026-12-20T06":{"dir":129,"ecmwf":[2.36,2.18,1.84],"gfs":[1.62,1.72,1.54],"main":[1.22,1.22,1.18],"per":6.3},
+  "2026-12-20T07":{"dir":130,"ecmwf":[2.42,2.28,1.92],"gfs":[1.66,1.7,1.58],"main":[1.26,1.26,1.22],"per":6.5},
+  "2026-12-20T08":{"dir":130,"ecmwf":[2.48,2.42,2.1],"gfs":[1.68,1.68,1.58],"main":[1.32,1.32,1.3],"per":6.6}
  },
  "Mooloolaba":{
   "2026-11-15T04":{"dir":52,"ecmwf":[1.02,1.06,1.1],"gfs":[0.76,0.78,0.9],"main":[0.76,0.74,0.82],"per":5.2},
@@ -11972,7 +12072,12 @@
   "2026-12-19T16":{"dir":127,"ecmwf":[1.2,1.08,1.0],"gfs":[0.66,0.7,0.66],"main":[0.82,0.82,0.74],"per":7.5},
   "2026-12-19T17":{"dir":128,"ecmwf":[1.3,1.08,1.02],"gfs":[0.68,0.72,0.68],"main":[0.84,0.84,0.76],"per":7.2},
   "2026-12-19T18":{"dir":130,"ecmwf":[1.38,1.08,1.06],"gfs":[0.72,0.76,0.68],"main":[0.86,0.86,0.78],"per":6.9},
-  "2026-12-19T19":{"dir":131,"ecmwf":[1.48,1.08,1.08],"gfs":[0.76,0.8,0.7],"main":[0.88,0.88,0.8],"per":6.7}
+  "2026-12-19T19":{"dir":131,"ecmwf":[1.48,1.08,1.08],"gfs":[0.76,0.8,0.7],"main":[0.88,0.88,0.8],"per":6.7},
+  "2026-12-20T04":{"dir":128,"ecmwf":[1.48,1.48,1.34],"gfs":[1.7,1.62,1.5],"main":[1.12,1.12,1.0],"per":7.0},
+  "2026-12-20T05":{"dir":130,"ecmwf":[1.64,1.58,1.38],"gfs":[1.74,1.7,1.56],"main":[1.2,1.2,1.06],"per":7.0},
+  "2026-12-20T06":{"dir":132,"ecmwf":[1.8,1.68,1.44],"gfs":[1.76,1.76,1.56],"main":[1.3,1.3,1.1],"per":7.3},
+  "2026-12-20T07":{"dir":134,"ecmwf":[1.96,1.78,1.48],"gfs":[1.8,1.84,1.56],"main":[1.38,1.38,1.16],"per":7.5},
+  "2026-12-20T08":{"dir":134,"ecmwf":[1.94,1.84,1.62],"gfs":[1.88,1.92,1.54],"main":[1.4,1.4,1.26],"per":7.6}
  },
  "Palm Beach Mk4":{
   "2026-11-15T04":{"dir":48,"ecmwf":[1.0,1.12,1.12],"gfs":[0.78,0.8,0.9],"main":[0.98,0.96,1.1],"per":3.9},
@@ -12534,7 +12639,12 @@
   "2026-12-19T16":{"dir":142,"ecmwf":[1.62,1.42,0.98],"gfs":[1.2,1.14,0.82],"main":[1.4,1.4,1.12],"per":9.2},
   "2026-12-19T17":{"dir":140,"ecmwf":[1.66,1.46,1.08],"gfs":[1.22,1.18,0.96],"main":[1.42,1.42,1.16],"per":8.4},
   "2026-12-19T18":{"dir":138,"ecmwf":[1.7,1.52,1.18],"gfs":[1.22,1.2,1.08],"main":[1.42,1.42,1.2],"per":7.2},
-  "2026-12-19T19":{"dir":136,"ecmwf":[1.74,1.56,1.28],"gfs":[1.22,1.22,1.12],"main":[1.44,1.44,1.24],"per":6.3}
+  "2026-12-19T19":{"dir":136,"ecmwf":[1.74,1.56,1.28],"gfs":[1.22,1.22,1.12],"main":[1.44,1.44,1.24],"per":6.3},
+  "2026-12-20T04":{"dir":136,"ecmwf":[2.24,1.96,1.7],"gfs":[1.58,1.62,1.3],"main":[1.62,1.62,1.6],"per":7.6},
+  "2026-12-20T05":{"dir":137,"ecmwf":[2.3,2.06,1.78],"gfs":[1.62,1.7,1.42],"main":[1.7,1.7,1.68],"per":7.8},
+  "2026-12-20T06":{"dir":137,"ecmwf":[2.36,2.18,1.84],"gfs":[1.62,1.72,1.54],"main":[1.76,1.76,1.76],"per":8.0},
+  "2026-12-20T07":{"dir":138,"ecmwf":[2.42,2.28,1.92],"gfs":[1.66,1.7,1.58],"main":[1.84,1.84,1.84],"per":7.8},
+  "2026-12-20T08":{"dir":138,"ecmwf":[2.48,2.42,2.1],"gfs":[1.68,1.68,1.58],"main":[1.94,1.94,1.92],"per":7.3}
  },
  "Sydney":{
   "2026-11-15T04":{"dir":128,"ecmwf":[1.02,1.58,1.3],"gfs":[0.94,1.02,1.04],"main":[1.06,1.04,1.2],"per":8.9},
@@ -13096,7 +13206,12 @@
   "2026-12-19T16":{"dir":133,"ecmwf":[1.86,1.82,1.82],"gfs":[1.6,1.5,1.48],"main":[1.74,1.74,1.54],"per":6.3},
   "2026-12-19T17":{"dir":133,"ecmwf":[1.84,1.78,1.8],"gfs":[1.56,1.48,1.44],"main":[1.7,1.7,1.52],"per":6.4},
   "2026-12-19T18":{"dir":134,"ecmwf":[1.82,1.76,1.76],"gfs":[1.52,1.44,1.42],"main":[1.68,1.68,1.52],"per":6.5},
-  "2026-12-19T19":{"dir":134,"ecmwf":[1.8,1.72,1.74],"gfs":[1.48,1.42,1.4],"main":[1.64,1.64,1.5],"per":6.5}
+  "2026-12-19T19":{"dir":134,"ecmwf":[1.8,1.72,1.74],"gfs":[1.48,1.42,1.4],"main":[1.64,1.64,1.5],"per":6.5},
+  "2026-12-20T04":{"dir":134,"ecmwf":[1.6,1.56,1.56],"gfs":[1.28,1.3,1.24],"main":[1.36,1.36,1.32],"per":6.2},
+  "2026-12-20T05":{"dir":134,"ecmwf":[1.58,1.54,1.54],"gfs":[1.26,1.28,1.22],"main":[1.34,1.34,1.3],"per":6.3},
+  "2026-12-20T06":{"dir":134,"ecmwf":[1.54,1.54,1.54],"gfs":[1.26,1.26,1.22],"main":[1.32,1.32,1.3],"per":6.4},
+  "2026-12-20T07":{"dir":134,"ecmwf":[1.52,1.52,1.52],"gfs":[1.24,1.26,1.2],"main":[1.3,1.3,1.28],"per":6.5},
+  "2026-12-20T08":{"dir":134,"ecmwf":[1.5,1.5,1.5],"gfs":[1.24,1.24,1.18],"main":[1.28,1.28,1.28],"per":6.5}
  },
  "Tweed Offshore":{
   "2026-11-15T04":{"dir":43,"ecmwf":[1.28,1.48,1.48],"gfs":[1.24,1.22,1.48],"main":[1.06,1.06,1.22],"per":4.1},
@@ -13658,7 +13773,12 @@
   "2026-12-19T16":{"dir":147,"ecmwf":[1.84,1.66,1.22],"gfs":[1.86,1.82,1.62],"main":[1.56,1.56,1.3],"per":6.3},
   "2026-12-19T17":{"dir":145,"ecmwf":[1.92,1.68,1.32],"gfs":[1.84,1.82,1.74],"main":[1.58,1.58,1.34],"per":6.5},
   "2026-12-19T18":{"dir":143,"ecmwf":[1.98,1.7,1.42],"gfs":[1.84,1.82,1.78],"main":[1.6,1.6,1.36],"per":7.1},
-  "2026-12-19T19":{"dir":141,"ecmwf":[2.06,1.72,1.52],"gfs":[1.84,1.82,1.78],"main":[1.62,1.62,1.4],"per":7.5}
+  "2026-12-19T19":{"dir":141,"ecmwf":[2.06,1.72,1.52],"gfs":[1.84,1.82,1.78],"main":[1.62,1.62,1.4],"per":7.5},
+  "2026-12-20T04":{"dir":146,"ecmwf":[2.76,2.42,2.12],"gfs":[2.92,2.88,2.6],"main":[1.9,1.9,1.84],"per":7.3},
+  "2026-12-20T05":{"dir":147,"ecmwf":[2.84,2.58,2.22],"gfs":[2.9,2.92,2.72],"main":[2.02,2.02,1.96],"per":7.8},
+  "2026-12-20T06":{"dir":147,"ecmwf":[2.92,2.76,2.34],"gfs":[2.9,2.88,2.74],"main":[2.12,2.12,2.08],"per":8.3},
+  "2026-12-20T07":{"dir":148,"ecmwf":[3.0,2.92,2.44],"gfs":[2.88,2.8,2.72],"main":[2.24,2.24,2.2],"per":8.7},
+  "2026-12-20T08":{"dir":147,"ecmwf":[2.94,2.94,2.62],"gfs":[2.82,2.68,2.7],"main":[2.28,2.28,2.22],"per":8.8}
  }
 },
 "windfc":{
@@ -14220,9 +14340,14 @@
   "2026-12-19T14":{"ecmwf":[12.0,null,null,135,null,null],"gfs":[7.0,null,null,117,null,null],"main":[18.0,null,null,131,null,null]},
   "2026-12-19T15":{"ecmwf":[13.0,null,null,151,null,null],"gfs":[9.0,null,null,138,null,null],"main":[24.0,null,null,151,null,null]},
   "2026-12-19T16":{"ecmwf":[14.0,null,null,161,null,null],"gfs":[9.0,null,null,148,null,null],"main":[19.0,null,null,155,null,null]},
-  "2026-12-19T17":{"ecmwf":[16.0,null,null,158,null,null],"gfs":[9.0,null,null,157,null,null],"main":[18.0,null,null,152,null,null]},
-  "2026-12-19T18":{"ecmwf":[19.0,null,null,152,null,null],"gfs":[8.0,null,null,160,null,null],"main":[22.0,null,null,155,null,null]},
-  "2026-12-19T19":{"ecmwf":[20.0,null,null,150,null,null],"gfs":[9.0,null,null,146,null,null],"main":[25.0,null,null,150,null,null]}
+  "2026-12-19T17":{"ecmwf":[17.0,null,null,157,null,null],"gfs":[9.0,null,null,157,null,null],"main":[18.0,null,null,152,null,null]},
+  "2026-12-19T18":{"ecmwf":[20.0,null,null,152,null,null],"gfs":[8.0,null,null,160,null,null],"main":[22.0,null,null,155,null,null]},
+  "2026-12-19T19":{"ecmwf":[20.0,null,null,150,null,null],"gfs":[9.0,null,null,146,null,null],"main":[25.0,null,null,150,null,null]},
+  "2026-12-20T04":{"ecmwf":[12.0,null,null,201,null,null],"gfs":[14.0,null,null,171,null,null],"main":[22.0,null,null,178,null,null]},
+  "2026-12-20T05":{"ecmwf":[13.0,null,null,195,null,null],"gfs":[13.0,null,null,173,null,null],"main":[20.0,null,null,179,null,null]},
+  "2026-12-20T06":{"ecmwf":[14.0,null,null,186,null,null],"gfs":[16.0,null,null,162,null,null],"main":[20.0,null,null,177,null,null]},
+  "2026-12-20T07":{"ecmwf":[16.0,null,null,177,null,null],"gfs":[18.0,null,null,154,null,null],"main":[17.0,null,null,176,null,null]},
+  "2026-12-20T08":{"ecmwf":[17.0,null,null,169,null,null],"gfs":[18.0,null,null,149,null,null],"main":[19.0,null,null,161,null,null]}
  },
  "94570":{
   "2026-11-15T04":{"ecmwf":[11.0,null,null,319,null,null],"gfs":[7.0,null,null,315,null,null],"main":[16.0,null,null,328,null,null]},
@@ -14782,9 +14907,14 @@
   "2026-12-19T14":{"ecmwf":[12.0,null,null,135,null,null],"gfs":[9.0,null,null,128,null,null],"main":[19.0,null,null,140,null,null]},
   "2026-12-19T15":{"ecmwf":[13.0,null,null,151,null,null],"gfs":[10.0,null,null,138,null,null],"main":[26.0,null,null,144,null,null]},
   "2026-12-19T16":{"ecmwf":[14.0,null,null,161,null,null],"gfs":[10.0,null,null,146,null,null],"main":[21.0,null,null,161,null,null]},
-  "2026-12-19T17":{"ecmwf":[16.0,null,null,158,null,null],"gfs":[9.0,null,null,152,null,null],"main":[24.0,null,null,151,null,null]},
-  "2026-12-19T18":{"ecmwf":[19.0,null,null,152,null,null],"gfs":[8.0,null,null,150,null,null],"main":[20.0,null,null,155,null,null]},
-  "2026-12-19T19":{"ecmwf":[20.0,null,null,150,null,null],"gfs":[8.0,null,null,151,null,null],"main":[27.0,null,null,153,null,null]}
+  "2026-12-19T17":{"ecmwf":[17.0,null,null,157,null,null],"gfs":[9.0,null,null,152,null,null],"main":[24.0,null,null,151,null,null]},
+  "2026-12-19T18":{"ecmwf":[20.0,null,null,152,null,null],"gfs":[8.0,null,null,150,null,null],"main":[20.0,null,null,155,null,null]},
+  "2026-12-19T19":{"ecmwf":[20.0,null,null,150,null,null],"gfs":[8.0,null,null,151,null,null],"main":[27.0,null,null,153,null,null]},
+  "2026-12-20T04":{"ecmwf":[12.0,null,null,201,null,null],"gfs":[16.0,null,null,149,null,null],"main":[14.0,null,null,213,null,null]},
+  "2026-12-20T05":{"ecmwf":[13.0,null,null,195,null,null],"gfs":[14.0,null,null,155,null,null],"main":[24.0,null,null,172,null,null]},
+  "2026-12-20T06":{"ecmwf":[14.0,null,null,186,null,null],"gfs":[14.0,null,null,156,null,null],"main":[24.0,null,null,174,null,null]},
+  "2026-12-20T07":{"ecmwf":[16.0,null,null,177,null,null],"gfs":[17.0,null,null,152,null,null],"main":[23.0,null,null,175,null,null]},
+  "2026-12-20T08":{"ecmwf":[17.0,null,null,169,null,null],"gfs":[20.0,null,null,152,null,null],"main":[24.0,null,null,162,null,null]}
  },
  "94580":{
   "2026-11-15T04":{"ecmwf":[8.0,null,null,294,null,null],"gfs":[8.0,null,null,319,null,null],"main":[12.0,null,null,306,null,null]},
@@ -15344,9 +15474,14 @@
   "2026-12-19T14":{"ecmwf":[17.0,null,null,140,null,null],"gfs":[15.0,null,null,170,null,null],"main":[25.0,null,null,141,null,null]},
   "2026-12-19T15":{"ecmwf":[18.0,null,null,138,null,null],"gfs":[14.0,null,null,176,null,null],"main":[25.0,null,null,149,null,null]},
   "2026-12-19T16":{"ecmwf":[19.0,null,null,137,null,null],"gfs":[16.0,null,null,157,null,null],"main":[24.0,null,null,151,null,null]},
-  "2026-12-19T17":{"ecmwf":[17.0,null,null,142,null,null],"gfs":[17.0,null,null,152,null,null],"main":[23.0,null,null,159,null,null]},
-  "2026-12-19T18":{"ecmwf":[16.0,null,null,150,null,null],"gfs":[17.0,null,null,153,null,null],"main":[22.0,null,null,173,null,null]},
-  "2026-12-19T19":{"ecmwf":[14.0,null,null,157,null,null],"gfs":[14.0,null,null,153,null,null],"main":[23.0,null,null,176,null,null]}
+  "2026-12-19T17":{"ecmwf":[17.0,null,null,143,null,null],"gfs":[17.0,null,null,152,null,null],"main":[23.0,null,null,159,null,null]},
+  "2026-12-19T18":{"ecmwf":[15.0,null,null,150,null,null],"gfs":[17.0,null,null,153,null,null],"main":[22.0,null,null,173,null,null]},
+  "2026-12-19T19":{"ecmwf":[14.0,null,null,157,null,null],"gfs":[14.0,null,null,153,null,null],"main":[23.0,null,null,176,null,null]},
+  "2026-12-20T04":{"ecmwf":[14.0,null,null,148,null,null],"gfs":[18.0,null,null,170,null,null],"main":[24.0,null,null,170,null,null]},
+  "2026-12-20T05":{"ecmwf":[13.0,null,null,150,null,null],"gfs":[18.0,null,null,173,null,null],"main":[25.0,null,null,171,null,null]},
+  "2026-12-20T06":{"ecmwf":[13.0,null,null,153,null,null],"gfs":[19.0,null,null,169,null,null],"main":[24.0,null,null,177,null,null]},
+  "2026-12-20T07":{"ecmwf":[13.0,null,null,156,null,null],"gfs":[20.0,null,null,166,null,null],"main":[21.0,null,null,177,null,null]},
+  "2026-12-20T08":{"ecmwf":[14.0,null,null,153,null,null],"gfs":[20.0,null,null,162,null,null],"main":[21.0,null,null,179,null,null]}
  },
  "94592":{
   "2026-11-15T04":{"ecmwf":[14.0,null,null,330,null,null],"gfs":[5.0,null,null,342,null,null],"main":[16.0,null,null,329,null,null]},
@@ -15906,9 +16041,14 @@
   "2026-12-19T14":{"ecmwf":[23.0,null,null,157,null,null],"gfs":[11.0,null,null,188,null,null],"main":[25.0,null,null,152,null,null]},
   "2026-12-19T15":{"ecmwf":[23.0,null,null,157,null,null],"gfs":[9.0,null,null,184,null,null],"main":[23.0,null,null,153,null,null]},
   "2026-12-19T16":{"ecmwf":[23.0,null,null,159,null,null],"gfs":[11.0,null,null,165,null,null],"main":[24.0,null,null,157,null,null]},
-  "2026-12-19T17":{"ecmwf":[22.0,null,null,165,null,null],"gfs":[11.0,null,null,163,null,null],"main":[23.0,null,null,176,null,null]},
+  "2026-12-19T17":{"ecmwf":[22.0,null,null,164,null,null],"gfs":[11.0,null,null,163,null,null],"main":[23.0,null,null,176,null,null]},
   "2026-12-19T18":{"ecmwf":[21.0,null,null,172,null,null],"gfs":[10.0,null,null,162,null,null],"main":[20.0,null,null,186,null,null]},
-  "2026-12-19T19":{"ecmwf":[20.0,null,null,178,null,null],"gfs":[8.0,null,null,170,null,null],"main":[21.0,null,null,180,null,null]}
+  "2026-12-19T19":{"ecmwf":[20.0,null,null,178,null,null],"gfs":[8.0,null,null,170,null,null],"main":[21.0,null,null,180,null,null]},
+  "2026-12-20T04":{"ecmwf":[16.0,null,null,186,null,null],"gfs":[13.0,null,null,183,null,null],"main":[17.0,null,null,185,null,null]},
+  "2026-12-20T05":{"ecmwf":[16.0,null,null,188,null,null],"gfs":[13.0,null,null,185,null,null],"main":[20.0,null,null,186,null,null]},
+  "2026-12-20T06":{"ecmwf":[18.0,null,null,188,null,null],"gfs":[13.0,null,null,182,null,null],"main":[19.0,null,null,188,null,null]},
+  "2026-12-20T07":{"ecmwf":[18.0,null,null,186,null,null],"gfs":[14.0,null,null,176,null,null],"main":[20.0,null,null,184,null,null]},
+  "2026-12-20T08":{"ecmwf":[18.0,null,null,178,null,null],"gfs":[14.0,null,null,174,null,null],"main":[20.0,null,null,177,null,null]}
  },
  "94596":{
   "2026-11-15T04":{"ecmwf":[6.0,null,null,353,null,null],"gfs":[7.0,null,null,9,null,null],"main":[10.0,null,null,356,null,null]},
@@ -16469,8 +16609,13 @@
   "2026-12-19T15":{"ecmwf":[17.0,null,null,160,null,null],"gfs":[18.0,null,null,139,null,null],"main":[16.0,null,null,197,null,null]},
   "2026-12-19T16":{"ecmwf":[16.0,null,null,167,null,null],"gfs":[17.0,null,null,130,null,null],"main":[17.0,null,null,163,null,null]},
   "2026-12-19T17":{"ecmwf":[16.0,null,null,163,null,null],"gfs":[19.0,null,null,133,null,null],"main":[15.0,null,null,160,null,null]},
-  "2026-12-19T18":{"ecmwf":[16.0,null,null,153,null,null],"gfs":[24.0,null,null,137,null,null],"main":[17.0,null,null,142,null,null]},
-  "2026-12-19T19":{"ecmwf":[16.0,null,null,148,null,null],"gfs":[28.0,null,null,144,null,null],"main":[20.0,null,null,147,null,null]}
+  "2026-12-19T18":{"ecmwf":[16.0,null,null,154,null,null],"gfs":[24.0,null,null,137,null,null],"main":[17.0,null,null,142,null,null]},
+  "2026-12-19T19":{"ecmwf":[16.0,null,null,148,null,null],"gfs":[28.0,null,null,144,null,null],"main":[20.0,null,null,147,null,null]},
+  "2026-12-20T04":{"ecmwf":[20.0,null,null,178,null,null],"gfs":[24.0,null,null,156,null,null],"main":[26.0,null,null,167,null,null]},
+  "2026-12-20T05":{"ecmwf":[18.0,null,null,178,null,null],"gfs":[26.0,null,null,154,null,null],"main":[23.0,null,null,162,null,null]},
+  "2026-12-20T06":{"ecmwf":[15.0,null,null,177,null,null],"gfs":[24.0,null,null,155,null,null],"main":[23.0,null,null,164,null,null]},
+  "2026-12-20T07":{"ecmwf":[13.0,null,null,175,null,null],"gfs":[24.0,null,null,157,null,null],"main":[22.0,null,null,161,null,null]},
+  "2026-12-20T08":{"ecmwf":[15.0,null,null,170,null,null],"gfs":[24.0,null,null,157,null,null],"main":[23.0,null,null,161,null,null]}
  },
  "94599":{
   "2026-11-15T04":{"ecmwf":[6.0,null,null,353,null,null],"gfs":[5.0,null,null,360,null,null],"main":[12.0,null,null,355,null,null]},
@@ -17031,8 +17176,13 @@
   "2026-12-19T15":{"ecmwf":[17.0,null,null,160,null,null],"gfs":[10.0,null,null,153,null,null],"main":[20.0,null,null,153,null,null]},
   "2026-12-19T16":{"ecmwf":[16.0,null,null,167,null,null],"gfs":[10.0,null,null,148,null,null],"main":[26.0,null,null,181,null,null]},
   "2026-12-19T17":{"ecmwf":[16.0,null,null,163,null,null],"gfs":[10.0,null,null,149,null,null],"main":[16.0,null,null,167,null,null]},
-  "2026-12-19T18":{"ecmwf":[16.0,null,null,153,null,null],"gfs":[10.0,null,null,145,null,null],"main":[22.0,null,null,155,null,null]},
-  "2026-12-19T19":{"ecmwf":[16.0,null,null,148,null,null],"gfs":[11.0,null,null,145,null,null],"main":[22.0,null,null,147,null,null]}
+  "2026-12-19T18":{"ecmwf":[16.0,null,null,154,null,null],"gfs":[10.0,null,null,145,null,null],"main":[22.0,null,null,155,null,null]},
+  "2026-12-19T19":{"ecmwf":[16.0,null,null,148,null,null],"gfs":[11.0,null,null,145,null,null],"main":[22.0,null,null,147,null,null]},
+  "2026-12-20T04":{"ecmwf":[20.0,null,null,178,null,null],"gfs":[12.0,null,null,173,null,null],"main":[27.0,null,null,172,null,null]},
+  "2026-12-20T05":{"ecmwf":[18.0,null,null,178,null,null],"gfs":[12.0,null,null,169,null,null],"main":[26.0,null,null,166,null,null]},
+  "2026-12-20T06":{"ecmwf":[15.0,null,null,177,null,null],"gfs":[12.0,null,null,171,null,null],"main":[26.0,null,null,163,null,null]},
+  "2026-12-20T07":{"ecmwf":[13.0,null,null,175,null,null],"gfs":[12.0,null,null,172,null,null],"main":[25.0,null,null,159,null,null]},
+  "2026-12-20T08":{"ecmwf":[15.0,null,null,170,null,null],"gfs":[14.0,null,null,169,null,null],"main":[25.0,null,null,162,null,null]}
  },
  "94767":{
   "2026-11-15T04":{"ecmwf":[10.0,null,null,143,null,null],"gfs":[13.0,null,null,194,null,null],"main":[16.0,null,null,172,null,null]},
@@ -17593,8 +17743,13 @@
   "2026-12-19T15":{"ecmwf":[12.0,null,null,120,null,null],"gfs":[15.0,null,null,102,null,null],"main":[14.0,null,null,122,null,null]},
   "2026-12-19T16":{"ecmwf":[12.0,null,null,123,null,null],"gfs":[15.0,null,null,103,null,null],"main":[12.0,null,null,138,null,null]},
   "2026-12-19T17":{"ecmwf":[10.0,null,null,122,null,null],"gfs":[14.0,null,null,103,null,null],"main":[12.0,null,null,139,null,null]},
-  "2026-12-19T18":{"ecmwf":[7.0,null,null,117,null,null],"gfs":[13.0,null,null,98,null,null],"main":[10.0,null,null,135,null,null]},
-  "2026-12-19T19":{"ecmwf":[4.0,null,null,119,null,null],"gfs":[11.0,null,null,102,null,null],"main":[7.0,null,null,134,null,null]}
+  "2026-12-19T18":{"ecmwf":[7.0,null,null,120,null,null],"gfs":[13.0,null,null,98,null,null],"main":[10.0,null,null,135,null,null]},
+  "2026-12-19T19":{"ecmwf":[4.0,null,null,119,null,null],"gfs":[11.0,null,null,102,null,null],"main":[7.0,null,null,134,null,null]},
+  "2026-12-20T04":{"ecmwf":[7.0,null,null,186,null,null],"gfs":[2.0,null,null,198,null,null],"main":[7.0,null,null,189,null,null]},
+  "2026-12-20T05":{"ecmwf":[6.0,null,null,187,null,null],"gfs":[2.0,null,null,207,null,null],"main":[7.0,null,null,194,null,null]},
+  "2026-12-20T06":{"ecmwf":[4.0,null,null,195,null,null],"gfs":[1.0,null,null,270,null,null],"main":[5.0,null,null,210,null,null]},
+  "2026-12-20T07":{"ecmwf":[2.0,null,null,198,null,null],"gfs":[2.0,null,null,39,null,null],"main":[5.0,null,null,200,null,null]},
+  "2026-12-20T08":{"ecmwf":[2.0,null,null,127,null,null],"gfs":[6.0,null,null,83,null,null],"main":[6.0,null,null,159,null,null]}
  },
  "95766":{
   "2026-11-15T04":{"ecmwf":[16.0,null,null,171,null,null],"gfs":[8.0,null,null,195,null,null],"main":[15.0,null,null,168,null,null]},
@@ -18154,9 +18309,14 @@
   "2026-12-19T14":{"ecmwf":[14.0,null,null,127,null,null],"gfs":[14.0,null,null,108,null,null],"main":[13.0,null,null,125,null,null]},
   "2026-12-19T15":{"ecmwf":[13.0,null,null,128,null,null],"gfs":[14.0,null,null,103,null,null],"main":[13.0,null,null,120,null,null]},
   "2026-12-19T16":{"ecmwf":[12.0,null,null,131,null,null],"gfs":[13.0,null,null,104,null,null],"main":[12.0,null,null,137,null,null]},
-  "2026-12-19T17":{"ecmwf":[11.0,null,null,135,null,null],"gfs":[13.0,null,null,104,null,null],"main":[12.0,null,null,142,null,null]},
-  "2026-12-19T18":{"ecmwf":[9.0,null,null,141,null,null],"gfs":[11.0,null,null,101,null,null],"main":[10.0,null,null,134,null,null]},
-  "2026-12-19T19":{"ecmwf":[8.0,null,null,152,null,null],"gfs":[8.0,null,null,108,null,null],"main":[8.0,null,null,145,null,null]}
+  "2026-12-19T17":{"ecmwf":[11.0,null,null,136,null,null],"gfs":[13.0,null,null,104,null,null],"main":[12.0,null,null,142,null,null]},
+  "2026-12-19T18":{"ecmwf":[9.0,null,null,146,null,null],"gfs":[11.0,null,null,101,null,null],"main":[10.0,null,null,134,null,null]},
+  "2026-12-19T19":{"ecmwf":[8.0,null,null,152,null,null],"gfs":[8.0,null,null,108,null,null],"main":[8.0,null,null,145,null,null]},
+  "2026-12-20T04":{"ecmwf":[8.0,null,null,225,null,null],"gfs":[5.0,null,null,231,null,null],"main":[5.0,null,null,206,null,null]},
+  "2026-12-20T05":{"ecmwf":[9.0,null,null,214,null,null],"gfs":[4.0,null,null,236,null,null],"main":[7.0,null,null,192,null,null]},
+  "2026-12-20T06":{"ecmwf":[9.0,null,null,201,null,null],"gfs":[3.0,null,null,240,null,null],"main":[6.0,null,null,185,null,null]},
+  "2026-12-20T07":{"ecmwf":[9.0,null,null,185,null,null],"gfs":[1.0,null,null,90,null,null],"main":[5.0,null,null,206,null,null]},
+  "2026-12-20T08":{"ecmwf":[8.0,null,null,159,null,null],"gfs":[7.0,null,null,96,null,null],"main":[5.0,null,null,178,null,null]}
  }
 },
 "windobs":{
@@ -18801,7 +18961,11 @@
   "2026-12-19T16":[156.0,11.0],
   "2026-12-19T17":[161.0,17.0],
   "2026-12-19T18":[165.0,15.0],
-  "2026-12-19T19":[175.0,9.0]
+  "2026-12-19T19":[175.0,9.0],
+  "2026-12-20T04":[182.0,15.0],
+  "2026-12-20T07":[183.0,19.0],
+  "2026-12-20T08":[186.0,17.0],
+  "2026-12-20T09":[181.0,20.0]
  },
  "94580":{
   "2026-11-27T05":[101.0,13.0],
@@ -19126,7 +19290,11 @@
   "2026-12-19T16":[152.0,32.0],
   "2026-12-19T17":[163.0,30.0],
   "2026-12-19T18":[163.0,30.0],
-  "2026-12-19T19":[151.0,30.0]
+  "2026-12-19T19":[151.0,30.0],
+  "2026-12-20T04":[197.0,15.0],
+  "2026-12-20T07":[184.0,24.0],
+  "2026-12-20T08":[181.0,24.0],
+  "2026-12-20T09":[180.0,22.0]
  },
  "94592":{
   "2026-11-27T05":[114.0,11.0],
@@ -19452,7 +19620,11 @@
   "2026-12-19T16":[165.0,28.0],
   "2026-12-19T17":[167.0,30.0],
   "2026-12-19T18":[165.0,24.0],
-  "2026-12-19T19":[148.0,24.0]
+  "2026-12-19T19":[148.0,24.0],
+  "2026-12-20T04":[210.0,22.0],
+  "2026-12-20T07":[203.0,19.0],
+  "2026-12-20T08":[198.0,19.0],
+  "2026-12-20T09":[199.0,19.0]
  },
  "94596":{
   "2026-11-27T05":[96.0,7.0],
@@ -19804,7 +19976,13 @@
   "2026-12-19T16":[199.0,20.0],
   "2026-12-19T17":[152.0,26.0],
   "2026-12-19T18":[158.0,20.0],
-  "2026-12-19T19":[184.0,17.0]
+  "2026-12-19T19":[184.0,17.0],
+  "2026-12-20T04":[159.0,20.0],
+  "2026-12-20T05":[148.0,26.0],
+  "2026-12-20T06":[150.0,22.0],
+  "2026-12-20T07":[153.0,22.0],
+  "2026-12-20T08":[156.0,22.0],
+  "2026-12-20T09":[155.0,24.0]
  },
  "94599":{
   "2026-11-27T05":[73.0,24.0],
@@ -20156,7 +20334,13 @@
   "2026-12-19T16":[179.0,26.0],
   "2026-12-19T17":[111.0,35.0],
   "2026-12-19T18":[113.0,39.0],
-  "2026-12-19T19":[162.0,39.0]
+  "2026-12-19T19":[162.0,39.0],
+  "2026-12-20T04":[174.0,41.0],
+  "2026-12-20T05":[139.0,35.0],
+  "2026-12-20T06":[135.0,41.0],
+  "2026-12-20T07":[140.0,33.0],
+  "2026-12-20T08":[146.0,32.0],
+  "2026-12-20T09":[149.0,33.0]
  },
  "94767":{
   "2026-11-27T05":[28.0,7.0],
@@ -20508,7 +20692,13 @@
   "2026-12-19T16":[102.0,28.0],
   "2026-12-19T17":[0.0,0.0],
   "2026-12-19T18":[143.0,9.0],
-  "2026-12-19T19":[130.0,9.0]
+  "2026-12-19T19":[130.0,9.0],
+  "2026-12-20T04":[257.0,9.0],
+  "2026-12-20T05":[246.0,9.0],
+  "2026-12-20T06":[217.0,11.0],
+  "2026-12-20T07":[206.0,11.0],
+  "2026-12-20T08":[213.0,9.0],
+  "2026-12-20T09":[164.0,20.0]
  },
  "95766":{
   "2026-11-27T05":[6.0,9.0],
@@ -20860,7 +21050,13 @@
   "2026-12-19T16":[129.0,19.0],
   "2026-12-19T17":[53.0,13.0],
   "2026-12-19T18":[336.0,6.0],
-  "2026-12-19T19":[266.0,9.0]
+  "2026-12-19T19":[266.0,9.0],
+  "2026-12-20T04":[274.0,7.0],
+  "2026-12-20T05":[0.0,0.0],
+  "2026-12-20T06":[260.0,13.0],
+  "2026-12-20T07":[250.0,11.0],
+  "2026-12-20T08":[244.0,9.0],
+  "2026-12-20T09":[104.0,7.0]
  }
 }
 }
